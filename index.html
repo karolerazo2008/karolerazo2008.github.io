@@ -1,0 +1,264 @@
+<IDOCTYPE html>
+	<html lang="es">
+		<head>
+			<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+			<title>Evaluación html y ess</title>
+			<link rel="stylesheet" href="styles.css">
+		</head>
+	<body>
+		<header>
+			<h1>Evaluación Html y css</h1>
+		</header>
+		<main>
+			<section class="formulario-seccion">
+				<h2>Formulario de Datos del Estudiante</h2>
+<hr>
+				<form action="" method="post">
+					<div class="contenedor_datos">
+						<div id="nombres_apellidos">
+								<div class="campo">
+									<label for="nombre">Nombres:</label>
+									<input type="text" id="nombre" name="nombre" required> 
+							</div>
+								<div class="campo">
+									<label for="apellidos">Apellidos:</label>
+									<input type="text" id="apellidos" name="apellidos" required>
+							</div>
+						</div>
+						<div id="grado materia">
+								<div class="campo">
+									<label for="grado">Grado:</label>
+									<input type="text" id="grado" name="grado" required>
+								</div>
+								<div class="campo">
+									<label for="materia">Materia:</label>
+									<input type="text" id="materia" name="materia" required>
+								</div>
+						</div>
+					</div>
+					<div class="campo">
+						<label for="calificacion">Calificación:</label>
+						<input type="number" id="calificacion" name="calificacion" min="0" max="5" step="0.1" required>
+					</div>
+<hr>
+						<h2>Preguntas</h2>
+					<div class="preguntas-seccion">
+							  <label>Pregunta 1: ¿Para que se utiliza la etiqueta<a> en HTML?</label>
+          <p>
+            <input type="radio" name="p1" value="A" required>
+			A.Para crear una tabla
+          </p>
+		  <p>
+		  <input type="radio" name="p1" value="B">
+           B.Para insertar una imagen
+		  </p>
+		  <p>
+          <input type="radio" name="p1" value="C">
+		  C.Para enlazar a otra pagina o citio wep
+		  </p>
+		  <p>
+		  <input type="radio" name="p1" value="D">
+          D.Para crear una lista
+          </p>
+		  <label>Pregunta 2:¿Que significa HTML?</label>
+          <p>
+            <input type="radio" name="p2" value="A" required>
+			A. Hyper Tool Markup Language
+          </p>
+		  <p>
+		  <input type="radio" name="p2" value="B">
+          B. Hyperlinks and Text Markup Language
+		  </p>
+		  <p>
+          <input type="radio" name="p2" value="C">
+		  C. Home Tool Markup Language
+		  </p>
+		  <p>
+		  <input type="radio" name="p2 value="D">
+          D. HyperText Markup Language
+          </p>
+		  <label>Pregunta 3:¿Cuál es la etiqueta correcta para insertar una imagen?</label>
+          <p>
+            <input type="radio" name="p3" value="A" required>
+			A. &lt;image src=&quot;foto.jpg&quot;&gt;
+          </p>
+		  <p>
+		  <input type="radio" name="p3" value="B">
+          B. &lt;img href=&quot;foto.jpg&quot;&gt;
+		  </p>
+		  <p>
+          <input type="radio" name="p3" value="C">
+		  C. &lt;img src=&quot;foto.jpg&quot;&gt;
+		  </p>
+		  <p>
+		  <input type="radio" name="p3" value="D">
+          &lt;picture&gt;foto.jpg&lt;/picture&gt;
+		  
+          </p>
+		  <label>Pregunta 4: ¿Qué etiqueta se usa para hacer un encabezado de primer nivel?</label>
+          <p>
+            <input type="radio" name="p4" value="A" required>
+		  A. &lt;header&gt;
+          </p>
+		  <p>
+		  <input type="radio" name="p4" value="B">
+          B. &lt;h1&gt;
+		  </p>
+		  <p>
+          <input type="radio" name="p4" value="C">
+		  C. &lt;heading1&gt;
+		  </p>
+		  <p>
+		  <input type="radio" name="p4" value="D">
+          D. &lt;title&gt;
+          </p>
+		  <label>Pregunta 5:¿Dónde se coloca la etiqueta &lt;title&gt; en un documento HTML?</label>
+          <p>
+            <input type="radio" name="p5" value="A" required>
+			A. Dentro del &lt;head&gt;
+          </p>
+		  <p>
+		  <input type="radio" name="p5" value="B">
+          B. Dentro del &lt;body&gt;
+		  </p>
+		  <p>
+          <input type="radio" name="p5" value="C">
+		  C. Fuera del &lt;html&gt;
+		  </p>
+		  <p>
+		  <input type="radio" name="p5" value="D">
+          D. Dentro de &lt;footer&gt;
+          </p>
+		  <label>Pregunta 6:¿Cuál es la estructura básica mínima de un documento HTML?</label>
+          <p>
+            <input type="radio" name="p6" value="A" required>
+			A. &lt;html&gt;&lt;head&gt;&lt;body&gt;&lt;/body&gt;&lt;/head&gt;&lt;/html&gt;
+          </p>
+		  <p>
+		  <input type="radio" name="p6" value="B">
+          B. &lt;html&gt;&lt;body&gt;&lt;head&gt;&lt;/head&gt;&lt;/body&gt;&lt;/html&gt;
+		  </p>
+		  <p>
+          <input type="radio" name="p6" value="C">
+		  C. &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;/body&gt;&lt;/html&gt;
+		  </p>
+		  <p>
+		  <input type="radio" name="p6" value="D">
+          D. &lt;body&gt;&lt;head&gt;&lt;html&gt;&lt;/html&gt;&lt;/head&gt;&lt;/body&gt;
+          </p>
+		  <label>Pregunta 7:¿Qué atributo en la etiqueta &lt;img&gt; describe el texto alternativo?</label>
+          <p>
+            <input type="radio" name="p7" value="A" required>
+			A. description
+          </p>
+		  <p>
+		  <input type="radio" name="p7" value="B">
+          B. alt
+		  </p>
+		  <p>
+          <input type="radio" name="p7" value="C">
+		  C. title
+		  </p>
+		  <p>
+		  <input type="radio" name="p7" value="D">
+          D. src
+          </p>
+		  <label>Pregunta 8: ¿Qué etiqueta se utiliza para crear una lista ordenada?</label>
+          <p>
+            <input type="radio" name="p8" value="A" required>
+			A. &lt;ul&gt;
+          </p>
+		  <p>
+		  <input type="radio" name="p8" value="B">
+          B. &lt;ol&gt;
+		  </p>
+		  <p>
+          <input type="radio" name="p8" value="C">
+		  C. &lt;list&gt;
+		  </p>
+		  <p>
+		  <input type="radio" name="p8" value="D">
+          D. &lt;li&gt;
+          </p>
+		  <label>Pregunta 9: ¿Cuál es el propósito del atributo href en HTML?</label>
+          <p>
+            <input type="radio" name="p9" value="A" required>
+			A. Definir el estilo de un elemento
+          </p>
+		  <p>
+		  <input type="radio" name="p9" value="B">
+          B. Especificar la fuente de una imagen
+		  </p>
+		  <p>
+          <input type="radio" name="p9" value="C">
+		  C. Especificar la dirección de un enlace
+		  </p>
+		  <p>
+		  <input type="radio" name="p9" value="D">
+          D. Crear una tabla
+          </p>
+		  <label>Pregunta 10:¿Qué etiqueta se usa para crear una celda de tabla?</label>
+          <p>
+            <input type="radio" name="p10" value="A" required>
+			A. &lt;th&gt;
+          </p>
+		  <p>
+		  <input type="radio" name="p10" value="B">
+          B. &lt;td&gt;
+		  </p>
+		  <p>
+          <input type="radio" name="p10" value="C">
+		  C. &lt;tr&gt;
+		  </p>
+		  <p>
+		  <input type="radio" name="p10" value="D">
+          D. &lt;tabledata&gt;
+          </p>
+		  <label>Pregunta 11:¿Qué etiqueta se usa para insertar una línea horizontal?</label>
+          <p>
+            <input type="radio" name="p11" value="A" required>
+		  A. &lt;line&gt;
+          </p>
+		  <p>
+		  <input type="radio" name="p11" value="B">
+          B. &lt;hr&gt;
+		  </p>
+		  <p>
+          <input type="radio" name="p11" value="C">
+		  C. &lt;br&gt;
+		  </p>
+		  <p>
+		  <input type="radio" name="p11" value="D">
+          D. &lt;border&gt;
+          </p>
+		  <label>Pregunta 12: ¿Cuál de estas etiquetas se utiliza para hacer énfasis en un texto?</label>
+          <p>
+            <input type="radio" name="p12" value="A" required>
+		  A. &lt;strong&gt;
+          </p>
+		  <p>
+		  <input type="radio" name="p12" value="B">
+          B. &lt;b&gt;
+		  </p>
+		  <p>
+		   <input type="radio" name="p12" value="C">
+		  C. &lt;em&gt;
+		  <p>
+		   <input type="radio" name="p12" value="D">
+		  
+          D. &lt;mark&gt;
+          </p>
+		  
+					</div>
+						<P> son diez preguntas y cada una tiene un puntaje de 0.5 puntos</p>
+					<button type="submit">Enviar</button>
+				</form>
+			</section>
+		</main>
+	<footer>
+		<p>Documento creado para fines educativos. &copy 2025 SENATEC</p>
+	</footer>
+
+	</body>
+	</html>
